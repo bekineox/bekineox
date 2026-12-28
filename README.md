@@ -6,7 +6,7 @@
 
 Shipping production web & mobile apps on scalable infrastructure
 
-Arba Minch, Ethiopia
+Addis Ababa, Ethiopia
 
 [![Website](https://img.shields.io/badge/zemaevents.com-1a1b27?style=flat-square&logo=googlechrome&logoColor=7aa2f7)](https://zemaevents.com)
 [![Email](https://img.shields.io/badge/Email-1a1b27?style=flat-square&logo=gmail&logoColor=7aa2f7)](mailto:beki.neox@gmail.com)
