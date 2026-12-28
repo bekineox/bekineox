@@ -73,6 +73,4 @@ Arba Minch, Ethiopia
 <div align="center">
   <img width="49%" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=bekineox&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="42%" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bekineox&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-  <br />
-  <img width="70%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=bekineox&theme=tokyonight&hide_border=true" />
 </div>
